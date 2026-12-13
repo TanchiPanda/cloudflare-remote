@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cloudflare 远程管理"
+  short_description: "DNS、Tunnel、Workers 与 R2 一站式管理"
+  default_prompt: "使用 $cloudflare-remote 帮我管理 Cloudflare 的 DNS、隧道或 Workers"
+
+policy:
+  allow_implicit_invocation: true
